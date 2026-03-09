@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PhotoPrism
+*.log
+
+# Data directories (don't commit these)
+db/
+redis/
+cache/
+storage/
+imports/
+originals/
